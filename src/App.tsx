@@ -1,3 +1,4 @@
+// IFRI Maroc — Main application root component
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { onAuthStateChanged, User as FirebaseUser } from 'firebase/auth';
 import { auth } from './firebase';
